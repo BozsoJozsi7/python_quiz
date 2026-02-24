@@ -1,0 +1,89 @@
+[
+  {
+    "típus" : 1,
+    "kérdés": "Ki festette a Mona Lisát? ",
+    "helyes_válasz": "Leonardo Da Vinci"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Hány foga van egy felnőtt embernek? ",
+    "helyes_válasz": "32"
+  },
+  {
+    "típus" : 1,
+    "kérdés": "Mi a legnagyobb kontinens a Földön? ",
+    "helyes_válasz": "Ázsia"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Hány deciliter egy liter? ",
+    "helyes_válasz": "10"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Mikor volt a Mohácsi vész? ",
+    "helyes_válasz": "1526"
+  },
+  {
+    "típus" : 1,
+    "kérdés": "Melyik bolygó van a legközelebb a Naphoz? ",
+    "helyes_válasz": "Merkúr"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Hány hét van egy évben? ",
+    "helyes_válasz": "52"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Hány évente rendeznek nyári olimpiai játékokat? ",
+    "helyes_válasz": "4"
+  },
+  {
+    "típus" : 1,
+    "kérdés": "Melyik a legnagyobb óceán a Földön? ",
+    "helyes_válasz": "Csendes-óceán"
+  },
+  {
+    "típus" : 2,
+    "kérdés": "Mennyi a 9 négyzete? ",
+    "helyes_válasz": "81"
+  },
+  {
+    "típus" : 3,
+    "kérdés": "Mennyi a 3/4 értéke két tizedesjegyre kerekítve? ",
+    "helyes_válasz": "0.75"
+  },
+  {
+    "típus" : 4,
+    "kérdés": "Mikor volt az első ember Holdra szállása? (éééé-hh-nn) ",
+    "helyes_válasz": "1969-07-20"
+  },
+  {
+    "típus" : 5,
+    "kérdés": "Sorold fel az 5 legnagyobb bolygót a Naprendszerben!",
+    "helyes_válasz": ["Jupiter", "Szaturnusz", "Uránusz", "Neptunusz", "Föld"]
+  },
+  {
+    "típus" : 6,
+    "kérdés": "Mi a legnagyobb emlős a Földön?",
+    "helyes_válasz": "kék bálna",
+    "válaszlehetőségek": ["jegesmedve", "afrikai elefánt", "kodiak-medve", "kék bálna"]
+  },
+  {
+    "típus" : 6,
+    "kérdés": "Ki alakította Tony Starkot a Marvel filmekben?",
+    "helyes_válasz": "Robert Downey Jr.",
+    "válaszlehetőségek": ["Chris Hemsworth", "Chris Evans", "Robert Downey Jr.", "Mark Ruffalo"]
+  },
+  {
+    "típus" : 6,
+    "kérdés": "Ki a Ragyogás rendezője?",
+    "helyes_válasz": "Stanley Kubrick",
+    "válaszlehetőségek": ["Stanley Kubrick", "Ridley Scott", "David Fincher", "Quentin Tarantino"]
+  },
+  {
+    "típus" : 7,
+    "kérdés" : "Ez az év szökőév?"
+  }
+]
